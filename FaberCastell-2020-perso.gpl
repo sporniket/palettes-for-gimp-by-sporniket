@@ -1,0 +1,131 @@
+GIMP Palette
+Name: FaberCastell-2020-perso
+Columns: 0
+#
+# Palette created after publicly available document from : 
+# * original link : https://www.denisbeauxarts.com/img/cms/FABER%20CASTELL%20NUANCIER.pdf
+# * archived link : http://web.archive.org/web/20240626091426/https://www.denisbeauxarts.com/img/cms/FABER%20CASTELL%20NUANCIER.pdf
+#
+# (c) 2020 David SPORN
+# SPDX-License-Identifier: CC0-1.0
+#
+255 255 255	101 - blanc
+255 250 153	103 - ivoire
+255 253 204	102 - jaune paille - crème
+240 238   4	104 - jaune clair transparent
+230 237  57	205 - jaune de cadmium citron
+255 242   0	105 - jaune cadmium clair
+255 245  51	106 - jaune de chrome clair
+255 231   1	107 - jaune de cadmium
+254 221   3	108 - jaune de cadmium foncé
+252 199   7	109 - jaune de chrome foncé
+251 189  20	111 - orangé de cadmium
+248 156  34	113 - orange transparent
+244 103  23	115 - orangé de cadmium foncé
+241  71  28	117 - rouge de cadmium clair
+229  49  39	118 - rouge écarlate
+240  55  56	121 - rouge géranium clair
+237  26  41	219 - écarlate intense
+239  41  61	126 - carmin foncé permanent
+237  25  45	223 - rouge profond
+176  32  27	217 - rouge de cadmium moyen
+191  31  50	225 - rouge foncé
+215  34  65	142 - garance foncée
+225  15  73	226 - cramoisi d'alizarine
+237  12  95	127 - carmin rose
+241  68 114	124 - carmin rosé
+240  43 160	128 - pourpre rose clair
+236   0 140	123 - fuchsia
+182  17  79	133 - magenta
+219 102 186	119 - magenta clair
+249 168 216	129 - garance rose
+202  22 148	125 - pourpre rose moyen
+153  39 152	134 - cramoisi
+ 86  38 145	160 - violet manganèse
+ 93  69 165	138 - violet
+ 84  47 151	136 - violet pourpre
+ 43  56 152	137 - violet bleu
+ 38  50 135	249 - mauve
+ 40  65 158	141 - bleu de Delft
+ 14  52  83	157 - indigo foncé
+ 20  65 128	247 - bleu indanthrène
+ 19 119 199	151 - bleu hélio rougeâtre
+ 43 111 192	143 - bleu de cobalt
+ 26  93 174	120 - bleu outremer
+115 176 227	140 - bleu outremer clair
+168 215 244	146 - bleu de smalt
+ 21 115 195	144 - bleu de cobalt verdâtre
+ 40 158 224	110 - bleu phtalo
+ 40 158 224	152 - bleu phtalo moyen
+ 63 179 235	145 - bleu phtalo clair
+  1 114 166	149 - bleu turquoise
+ 14 108 177	246 - bleu de Prusse
+  0 124 144	155 - turquoise hélio
+  0 143 177	153 - turquoise de cobalt
+145 219 224	154 - turquoise de cobalt clair
+  0 162 181	156 - vert de cobalt
+  0  98  96	158 - vert intense
+  0 122  93	159 - vert de Hooker
+  0 145 102	264 - vert phtalo foncé
+ 23 177 155	276 - vert oxyde de chrome ardent
+  0 169 136	161 - vert phtalo
+ 40 172 101	163 - vert émeraude
+102 202 167	162 - vert phtalo clair
+179 225 138	171 - vert clair
+115 203 105	166 - vert herbe
+ 64 185  60	112 - vert feuille
+ 46 166  57	266 - vert permanent
+ 51 113  33	167 - vert permanent olive
+ 17  63  26	267 - vert pin
+ 25  70  28	278 - vert oxyde de chrome
+ 28  82  28	165 - vert genévrier
+ 81 105  33	173 - vert olive jaunâtre
+208 177  12	268 - vert doré
+152 197  25	170 - vert de mai
+107 155  32	168 - terre verte jaunâtre
+ 85 117  49	174 - vert oxyde de chrome opaque
+130 173 134	172 - terre verte
+136  43  43	169 - caput mortem
+ 83  26  13	263 - caput mortem violet
+200  12  66	193 - carmin brûlé
+168   3  79	194 - rouge violet
+193 101 186	135 - rouge violet clair
+245 118 141	130 - ton chair foncé
+247 138 122	131 - ton chair moyen
+250 185 184	132 - ton chair clair
+225 140 112	189 - cannelle
+212  88  74	191 - rouge Pompéi
+156  71  65	192 - rouge indien
+191  89  63	190 - rouge de Venise
+224 111  42	188 - sanguine
+185 100  19	187 - ocre brûlée
+205 111  37	186 - terracotta
+206 139  18	183 - ocre claire
+253 210   5	185 - jaune de Naples
+238 176  13	184 - jaune de Naples foncé
+173 122  39	182 - ocre brune
+135 105  37	180 - terre d'ombre
+117  61   7	179 - bistre
+117  55   8	176 - brun Van Dyck
+117  60  12	178 - nougat
+ 67  30   3	280 - ombre brûlée
+172  84  20	283 - terre de Sienne brûlée
+ 91  24   7	177 - brun de noix
+ 30  19   2	175 - sépia foncée
+ 62  55  49	275 - gris chaud VI
+ 94  88  79	274 - gris chaud V
+136 129 118	273 - gris chaud IV
+168 159 149	272 - gris chaud III
+200 192 181	271 - gris chaud II
+221 213 205	270 - gris chaud I
+230 230 230	230 - gris froid I
+204 203 203	231 - gris froid II
+170 175 179	232 - gris froid III
+112 109 110	233 - gris froid IV
+112 109 110	234 - gris froid V
+ 31  37  46	235 - gris froid VI
+  0   9  23	181 - gris de Payne
+ 17  14  18	199 - noir
+180 179 177	251 - argent
+191 167  93	250 - or
+145  96  69	252 - cuivre
